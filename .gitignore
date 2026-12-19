@@ -1,0 +1,13 @@
+Backups/
+*.sav
+*.ucas
+*.utoc
+*.pak
+*.bin
+*.exe
+*.zip
+*.tmp
+*.pdb
+.vs/
+bin/
+obj/
